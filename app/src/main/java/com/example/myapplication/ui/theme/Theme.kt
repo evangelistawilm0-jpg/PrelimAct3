@@ -1,4 +1,4 @@
-package com.example.componentkit.ui.theme
+package com.example.myapplication.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -7,9 +7,7 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
-import com.example.myapplication.ui.theme.AppShapes
-import com.example.myapplication.ui.theme.DarkColors
-import com.example.myapplication.ui.theme.LightColors
+import com.example.componentkit.ui.theme.AppTypography
 
 @Composable
 fun AppTheme(
